@@ -3,13 +3,14 @@
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { statusLabel, type Project } from "@/lib/projects";
+import { INDEX_STOP, STEP_HOLD, goToStop } from "@/lib/projectStops";
 import ScrollyRail from "./ScrollyRail";
 import SitePreview from "./SitePreview";
 import { useScrollytelling } from "./useScrollytelling";
 
 // One block per project, same scrollytelling mechanic as Story (How I got
 // here): the stage pins and each project holds the screen, then crossfades
-// into the next as you scroll. A panel carries the status and year, the
+// into the next, one per wheel gesture (StepScroll). A panel carries the status and year, the
 // name, the short description, the stack line and a live preview of the
 // site; the whole panel links to the project's detail page. Without JS,
 // with reduced motion, or on small screens the panels render as a normal
@@ -26,7 +27,8 @@ export default function ProjectsShowcase({
   const rootRef = useRef<HTMLElement>(null);
   const [active, setActive] = useState(0);
   const [railOn, setRailOn] = useState(false);
-  const { jumpTo } = useScrollytelling(rootRef, {
+  useScrollytelling(rootRef, {
+    hold: STEP_HOLD,
     onIndex: setActive,
     onActive: setRailOn,
   });
@@ -55,6 +57,13 @@ export default function ProjectsShowcase({
                 {blurb}
               </p>
             )}
+            <button
+              type="button"
+              className="mono link back-to-index"
+              onClick={() => goToStop(INDEX_STOP)}
+            >
+              ↑ all projects
+            </button>
           </div>
 
           <div className="story-panels">
@@ -63,6 +72,7 @@ export default function ProjectsShowcase({
                 key={p.slug}
                 href={`/projects/${p.slug}`}
                 className="story-panel"
+                data-stop={p.slug}
                 style={{ display: "block" }}
               >
                 <div style={{ display: "flex", gap: 40, flexWrap: "wrap", alignItems: "center" }}>
@@ -136,7 +146,7 @@ export default function ProjectsShowcase({
         items={items.map((p) => ({ key: p.slug, label: p.name }))}
         active={active}
         visible={railOn}
-        onJump={jumpTo}
+        onJump={(i) => goToStop(items[i].slug)}
         label={`${title} projects`}
       />
     </section>
