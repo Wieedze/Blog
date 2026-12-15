@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { projects, type Project } from "@/lib/projects";
 import Deck from "@/components/Deck";
 import PageShell from "@/components/PageShell";
+import ProjectsIndex from "@/components/ProjectsIndex";
+import StepScroll from "@/components/StepScroll";
 import ProjectsShowcase from "@/components/ProjectsShowcase";
 
 export const metadata: Metadata = {
@@ -29,19 +31,28 @@ const groups: {
 
 // Same construction as the home: an intro sheet, then one sheet per domain
 // sliding over it, each running the shared scrollytelling (one panel per
-// project, crossfading as you scroll).
+// project, crossfading as you scroll). StepScroll makes each wheel gesture
+// move by exactly one project; the index on the intro sheet jumps to any.
 export default function ProjectsPage() {
   const [web3, music] = groups;
 
   return (
     <Deck>
+      <StepScroll />
       <div className="sheet">
         <PageShell
           eyebrow="What I build"
           title="Projects"
           lede="Everything I'm building or have shipped: products in production, paid contracts, hackathon experiments. Web3 on one side, music and sound on the other."
           style={{ paddingTop: 0, width: "100%" }}
-        />
+        >
+          <ProjectsIndex
+            groups={groups.map((g) => ({
+              title: g.title,
+              items: projects.filter((p) => p.domain === g.domain),
+            }))}
+          />
+        </PageShell>
       </div>
 
       <div className="sheet">

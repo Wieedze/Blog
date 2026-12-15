@@ -24,10 +24,21 @@ const TAIL = 0.85;
 // is already gone and the next one has not appeared yet.
 const FADE = 0.3;
 
+// Share of the track's scroll range at which panel `index` sits fully shown,
+// in the middle of its hold beat.
+export function panelProgress(index: number, count: number, hold = HOLD) {
+  return Math.min(1, (index + hold / 2) / (count - 1)) * TAIL;
+}
+
 export function useScrollytelling(
   rootRef: RefObject<HTMLElement | null>,
-  opts?: { onIndex?: (index: number) => void; onActive?: (active: boolean) => void }
+  opts?: {
+    onIndex?: (index: number) => void;
+    onActive?: (active: boolean) => void;
+    hold?: number;
+  }
 ) {
+  const hold = opts?.hold ?? HOLD;
   // Latest callbacks without retriggering the effect.
   const onIndexRef = useRef(opts?.onIndex);
   onIndexRef.current = opts?.onIndex;
@@ -68,7 +79,7 @@ export function useScrollytelling(
       const u = p * segments;
       const i = Math.min(Math.floor(u), segments - 1);
       const f = u - i;
-      return i + smooth(clamp01((f - HOLD) / (1 - HOLD)));
+      return i + smooth(clamp01((f - hold) / (1 - hold)));
     };
 
     const apply = (pos: number) => {
@@ -123,7 +134,7 @@ export function useScrollytelling(
       ro.disconnect();
       onActiveRef.current?.(false);
     };
-  }, [rootRef]);
+  }, [rootRef, hold]);
 
   // Scroll so panel `index` sits fully shown (middle of its hold beat).
   // Goes through Lenis when it drives the scroll, so the glide matches the
@@ -136,15 +147,16 @@ export function useScrollytelling(
       if (!root || !track || count < 2) return;
       const range = track.offsetHeight - window.innerHeight;
       if (range <= 0) return;
-      const p = Math.min(1, (index + HOLD / 2) / (count - 1));
       const top =
-        window.scrollY + track.getBoundingClientRect().top + range * p * TAIL;
+        window.scrollY +
+        track.getBoundingClientRect().top +
+        range * panelProgress(index, count, hold);
       const lenis = (window as unknown as { __lenis?: { scrollTo: (t: number) => void } })
         .__lenis;
       if (lenis) lenis.scrollTo(top);
       else window.scrollTo({ top, behavior: "smooth" });
     },
-    [rootRef]
+    [rootRef, hold]
   );
 
   return { jumpTo };

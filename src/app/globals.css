@@ -251,6 +251,38 @@ h3 { font-size: var(--fs-h3); }
   will-change: opacity, transform;
 }
 
+/* --- Projects index (ProjectsIndex.tsx) --- */
+/* Three even columns on wide screens: web3 runs over two, music takes one. */
+.projects-index { display: grid; gap: 36px; }
+.projects-index ul { list-style: none; margin: 14px 0 0; padding: 0; }
+.projects-index a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+  transition: color .25s var(--ease);
+}
+.projects-index a:hover { color: var(--accent); }
+@media (min-width: 880px) {
+  .projects-index { grid-template-columns: 2fr 1fr; }
+  .projects-index > :first-child ul { columns: 2; column-gap: 36px; }
+  .projects-index li { break-inside: avoid; }
+}
+
+/* Only useful where the panels are pinned and the index is far above. */
+.back-to-index {
+  display: none;
+  margin-top: 12px;
+  padding: 0;
+  border-width: 0 0 1px;
+  background: none;
+  cursor: pointer;
+  font-size: var(--fs-xs);
+}
+.story-ready .back-to-index { display: inline-block; }
+
 /* --- Scrollytelling jump rail (ScrollyRail.tsx) --- */
 /* A quiet ladder truly fixed at the middle of the screen edge: one tick per
    panel, the name surfaces on hover and on the active tick. Rendered in a
