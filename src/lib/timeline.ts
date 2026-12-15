@@ -114,7 +114,7 @@ export const timeline: Milestone[] = [
     year: "2026",
     title: "intuition.box DAO",
     context: "Delegated voting, with a team",
-    body: "Liquid Democracy moves from proof of concept to an app members will use: lend your vote on a weekly quest, keep the position and the right to revoke. I built the delegation side, from the Solidity caveat to the screens.",
+    body: "Liquid Democracy moves from proof of concept to an app members will use: lend your vote on a weekly quest, keep the position and the right to revoke. I built the delegation side of Quest, from the Solidity caveat to the screens, and I'm now lead developer on Mission 11, the next stage of the app.",
     link: "/projects/intuition-box-dao",
   },
 ];

@@ -16,7 +16,7 @@ export default function NowPage() {
         <h2>Main focus</h2>
         <ul>
           <li>
-            <strong>intuition.box DAO</strong>: delegated voting for the DAO's weekly quests, with a team. Lend your vote to someone you trust, keep the position and the right to revoke. It works on Intuition testnet, and contributions are open. <a href="https://github.com/intuition-box/DAO">The repo</a>.
+            <strong>intuition.box DAO</strong>: I'm lead developer on Mission 11, building the DAO's app with a team. It follows my work on Quest, the weekly quests, where I built the delegated voting. Lend your vote to someone you trust, keep the position and the right to revoke. It works on Intuition testnet, and contributions are open. <a href="https://github.com/intuition-box/DAO">The repo</a>.
           </li>
           <li>
             <strong>ARP</strong>: the public pulse for tools and autonomous agents. You can install it in Claude Code, and it runs on Intuition testnet. I'm looking for the first people to try it and tell me what's wrong with it. <a href="https://arp.intuition.box">Try it</a>.

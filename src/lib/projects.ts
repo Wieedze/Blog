@@ -83,17 +83,17 @@ export const projects: Project[] = [
     name: "intuition.box DAO",
     tagline: "Lend your vote on a quest, keep control of it.",
     status: "building",
-    role: "Delegated voting: contract, services and interface (team project)",
+    role: "Lead developer on Mission 11; delegated voting on Quest (team project)",
     stack: ["Solidity", "Foundry", "ERC-7710", "MetaMask Smart Accounts", "Intuition MultiVault", "TypeScript", "React"],
     description:
-      "The app where intuition.box members decide together. Its first initiative is Quest: one quest every week, $250 for three winners, picked by the members' votes, with every proposal, entry and vote recorded as a claim on the Intuition graph. It's a team project, forked from BuildProof. My part is the delegated voting: a member lends their voice on one quest, or on all of them, to someone they trust. The delegate casts it within a cap, the position lands on the owner's wallet, and the delegate can never withdraw it. The rules sit in a custom ERC-7710 caveat, QuestVoteEnforcer: deposit only, once per quest, and only inside the delegation window. It's the follow-up to the Liquid Democracy proof of concept, this time inside an app people will use every week. The delegated voting runs on Intuition testnet for now.",
+      "The app where intuition.box members decide together. Its first initiative is Quest: one quest every week, $250 for three winners, picked by the members' votes, with every proposal, entry and vote recorded as a claim on the Intuition graph. It's a big team project, forked from BuildProof. I joined on Quest, where I built the delegated voting, and I'm now lead developer on Mission 11, the next stage of the app. How the delegation works: a member lends their voice on one quest, or on all of them, to someone they trust. The delegate casts it within a cap, the position lands on the owner's wallet, and the delegate can never withdraw it. The rules sit in a custom ERC-7710 caveat, QuestVoteEnforcer: deposit only, once per quest, and only inside the delegation window. It's the follow-up to the Liquid Democracy proof of concept, this time inside an app people will use every week. The delegated voting runs on Intuition testnet for now.",
     highlights: [
       "Delegate your vote on one quest or on every quest, with a cap, revocable anytime",
       "Custom ERC-7710 caveat (QuestVoteEnforcer): deposit only, once per quest, inside a set window",
       "A delegate can pass on the voices it carries; loops are detected and skipped",
       "After a guided setup, a key kept in the browser signs votes and delegations without wallet popups",
       "Results are snapshots of member votes, with the delegated part recorded",
-      "Team project, open to contributions",
+      "Lead developer on Mission 11, a team project open to contributions",
     ],
     links: [
       { label: "Site", url: "https://dao.intuition.box" },
