@@ -57,8 +57,10 @@ const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 // These always appear; the rest of the list fills up to REPO_LIMIT by stars.
 const PINNED = [
   "intuition-box/Sofia",
-  "Wieedze/ARP",
+  "intuition-box/ARP",
+  "intuition-box/DAO",
   "intuition-box/Hourglass",
+  "intuition-box/Liquid-Voting",
   "Wieedze/SPA-TransubtilRecord-website-",
   "Wieedze/MoodzFilter",
   "intuition-box/FeeProxy",

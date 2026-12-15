@@ -9,36 +9,54 @@ export const metadata: Metadata = {
 // Edit this page often: it's the pulse of the site.
 export default function NowPage() {
   return (
-    <PageShell eyebrow="Updated: November 2026" title="Right now">
+    <PageShell eyebrow="Updated: December 2026" title="Right now">
       <div className="prose">
         <p>What I'm working on at the moment. Updated whenever the focus shifts.</p>
 
         <h2>Main focus</h2>
         <ul>
           <li>
-            <strong>ARP</strong>: heading toward the MVP. The core is rebuilt as a monorepo on testnet (CLI, runtime hook, MCP server, probe, Claude Code and Gemini plugins) and the pitch is sharper: ARP makes money flow to the tools agents actually use. November is for building, with a demo aimed at EthCC 2027. No users yet, and I'd rather say it. <a href="/projects/arp">Project page</a>.
+            <strong>intuition.box DAO</strong>: I'm lead developer on Mission 11, building the DAO's app with a team. It follows my work on Quest, the weekly quests, where I built the delegated voting. Lend your vote to someone you trust, keep the position and the right to revoke. It works on Intuition testnet, and contributions are open. <a href="https://github.com/intuition-box/DAO">The repo</a>.
           </li>
           <li>
-            <strong>MoodzFilter</strong>: my first VST, a multi-model filter with drive and a tempo-synced LFO, in C++ with JUCE. It loads in Ableton Live; this week I'm choosing its four filter models by ear, on my own tracks. <a href="/projects/moodzfilter">Project page</a>.
-          </li>
-          <li>
-            <strong>Sofia</strong>: a repositioning around one gesture, recommending a page. Free Recommends through our relayer (sign in with email or Google, no wallet needed), a cleaner explorer and Spotters, a monthly game of finding good pages first. <a href="/projects/sofia">Project page</a>.
+            <strong>ARP</strong>: the public pulse for tools and autonomous agents. You can install it in Claude Code, and it runs on Intuition testnet. I'm looking for the first people to try it and tell me what's wrong with it. <a href="https://arp.intuition.box">Try it</a>.
           </li>
         </ul>
 
         <h2>Recently shipped</h2>
         <ul>
           <li>
-            <strong>Transubtil Records</strong>: the new site of the psytrance label I'm part of is live. Label showcase, artist booking, the full catalogue, and a newsletter that drafts itself when a release lands on Bandcamp. <a href="/projects/transubtil-records">Project page</a>.
+            <strong>ARP 0.0.11</strong>: npm package, Claude Code plugin, hosted MCP server, and a record of what happened after paid x402 calls.
           </li>
           <li>
-            <strong>Liquid Democracy</strong>: Mission 10 for the intuition.box DAO, delivered. Vote delegation by domain, scoped by the Intuition graph. <a href="/journal/liquid-democracy-graph-scoped-delegation">The write-up</a>.
+            <strong>TrackHunter</strong>: BPM, key and Camelot code for each track, and better Bandcamp matching.
+          </li>
+          <li>
+            <strong>Optimeca</strong>: a redesign of the site I built for a friend's engine-tuning business. <a href="https://optimeca.org">optimeca.org</a>.
+          </li>
+          <li>
+            <strong>Liquid Democracy</strong>: Mission 10 for the intuition.box DAO, and the base for the delegated voting above. <a href="/journal/liquid-democracy-graph-scoped-delegation">The write-up</a>.
+          </li>
+        </ul>
+
+        <h2>Writing elsewhere</h2>
+        <ul>
+          <li>
+            <a href="https://dev.to/wieedze/twenty-one-payers-and-fourteen-of-them-were-the-seller-83e">Twenty-one payers, and fourteen of them were the seller</a> (dev.to, December 2026)
+          </li>
+          <li>
+            <a href="https://dev.to/wieedze/your-agent-cant-approve-its-own-raise-4nnf">Your agent can't approve its own raise</a> (dev.to, November 2026)
+          </li>
+          <li>
+            <a href="https://dev.to/wieedze/why-does-no-agent-remember-what-worked-5hbl">Why does no agent remember what worked?</a> (dev.to, November 2026)
           </li>
         </ul>
 
         <h2>In the background</h2>
         <ul>
-          <li>Loka, Hourglass, the Intuition FeeProxy, TrackHunter, OddWave Studio, and music production as Radikal Moodz.</li>
+          <li>
+            Sofia. MoodzFilter, my first VST, with its drive and LFO in place. Loka, the audio companion for a meditation board game. Hourglass, cut back to payments and getting ready for more chains. The Intuition FeeProxy, and music production as Radikal Moodz.
+          </li>
         </ul>
       </div>
     </PageShell>

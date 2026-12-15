@@ -72,7 +72,7 @@ export const timeline: Milestone[] = [
     year: "2026",
     title: "Hourglass",
     context: "Value delegation",
-    body: "Deeper into value delegation with intuition.box: a non-custodial system where a beneficiary pulls their revenue directly at the source, from the account that pays them, via the MetaMask Delegation Framework (ERC-7710). We then took the idea to ETHGlobal Lisbon and built the automated version.",
+    body: "Deeper into value delegation with intuition.box: a non-custodial system where a beneficiary pulls their revenue directly at the source, from the account that pays them, via the MetaMask Delegation Framework (ERC-7710). We took an automated, agent-run version to ETHGlobal Lisbon, then cut it to keep the product to one thing: bounded payments.",
     link: "/projects/ourglass",
   },
   {
@@ -102,5 +102,19 @@ export const timeline: Milestone[] = [
     context: "First VST",
     body: "Back to where it started: building my own sound tools, this time in C++. MoodzFilter is a multi-model filter with drive and a tempo-synced LFO, made for my own productions, with the same agentic method I use on ARP.",
     link: "/projects/moodzfilter",
+  },
+  {
+    year: "2026",
+    title: "ARP, rebuilt",
+    context: "From hackathon MVP to something you can install",
+    body: "A full rebuild of the reputation idea around one moment: the second before an agent installs a tool or pays an endpoint. It ships as a Claude Code plugin, an npm package and a hosted MCP server, on Intuition testnet. Next step: results written by people who aren't me.",
+    link: "/projects/arp",
+  },
+  {
+    year: "2026",
+    title: "intuition.box DAO",
+    context: "Delegated voting, with a team",
+    body: "Liquid Democracy moves from proof of concept to an app members will use: lend your vote on a weekly quest, keep the position and the right to revoke. I built the delegation side of Quest, from the Solidity caveat to the screens, and I'm now lead developer on Mission 11, the next stage of the app.",
+    link: "/projects/intuition-box-dao",
   },
 ];

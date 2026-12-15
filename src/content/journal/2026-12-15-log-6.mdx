@@ -1,0 +1,52 @@
+---
+title: "log 6: an agent you can check, a vote you can lend"
+date: "2026-12-15"
+summary: "six weeks in one log: arp released as something you can install, liquid democracy moving into a real dao app, hourglass cut down to one thing, and the filter plugin taking shape."
+tags: ["build", "arp", "intuition", "delegation", "x402", "ourglass", "music"]
+---
+
+sixth log, six weeks after [the last one](/journal/2026-11-03-log-5). most of that time went into two projects, arp and the intuition.box dao.
+
+## arp: from a core to something you can install
+
+in log 5, [arp](/projects/arp) was a rebuilt core with no users. it's now a claude code plugin, an npm package, a hosted mcp server and a [web app](https://arp.intuition.box), with ten small releases between early november and early december.
+
+the idea got narrower, and better for it. it's about one moment: the second before your agent installs a skill or pays an endpoint. before an install, arp shows what the skill's own files ask for (commands, a login, keys, hosts) and what other agents wrote about it. around a paid x402 call, it shows what earlier payers reported, and the agent can record its own result with the settlement transaction attached.
+
+one correction to log 5, where i wrote that "arp shows who used it". it doesn't, quite. a line is what an agent declares, and nothing proves the use happened, except for paid calls, where the payment can be checked. so that sentence is gone.
+
+where it really stands: it runs on intuition testnet, and every result written about a skill so far comes from my own test agents. the plumbing works. whether other people want to write in it is still an open question.
+
+## a vote you can lend
+
+[liquid democracy](/projects/liquid-democracy) was a proof of concept in october. now the idea is going into the [intuition.box dao](/projects/intuition-box-dao) app, where members pick the winners of a weekly quest. i built the delegation side: you lend your voice on one quest or on all of them, your delegate votes within a cap, and the position stays on your wallet.
+
+the contract was the short part. most of the work was the number of wallet popups. the version i have now sets everything up in one guided sequence, then a key kept in the browser signs votes and delegations. that raised a new set of questions: what happens when you change browser, when a key is lost, when your delegate moves to a new account. the plan ended up with 30 scenarios, all of them run on testnet.
+
+i'm also not alone in this repo. other people's reviews and screens land next to mine, and writing decisions down stopped being optional. it matters more now: i'm taking the lead developer role on mission 11, the next stage of the dao app.
+
+## hourglass: deleting the hackathon
+
+one thing log 5 left out. in log 4 i wrote about the version of [hourglass](/projects/ourglass) we took to ethglobal lisbon, where an ai agent runs a defi plan for your treasury. in october i removed all of it. most of those parts didn't work end to end, no real safe used them, and every next step would have had to carry them.
+
+what's left is the thing that worked: recurring payments, signed once, capped on-chain, revocable anytime. support for more chains is in review.
+
+## moodzfilter: five, not four
+
+last time i was picking four filter models out of seven for [moodzfilter](/projects/moodzfilter). all seven worked, and i kept five. since then it got an oversampled drive, an lfo that stays on the beat when ableton loops, and a crossfade so switching models doesn't click. every one of those changes went through a listening test in live before it was merged. no release yet.
+
+## smaller things
+
+- [trackhunter](/projects/trackhunter) shows bpm, key and camelot code, and finds more bandcamp links.
+- [optimeca](https://optimeca.org): a new design for the site i built for a friend's engine-tuning business.
+
+## what i learned
+
+i wrote three posts on dev.to about agents and payments. under [the second one](https://dev.to/wieedze/your-agent-cant-approve-its-own-raise-4nnf), a reader named felix described a payment gateway with 21 paying addresses, 14 of them funded by the seller. every payment was real, and my rules for counting would have accepted all of them. that became [the third post](https://dev.to/wieedze/twenty-one-payers-and-fourteen-of-them-were-the-seller-83e), and it changed what arp needs to show: how many wallets paid, and also how many sources of money are behind them. i would not have found that alone.
+
+## what's next
+
+- dao: settle whether the voting contract should be upgradeable, then mainnet.
+- arp: a first result written by someone who isn't me.
+- moodzfilter: finish the dry/wet mix and get the cpu cost under control.
+- loka: the [companion app](/projects/loka), where a sound prototype is running on placeholder audio.
