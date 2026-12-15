@@ -12,6 +12,7 @@ const EMAIL = "maxime.moodz@gmail.com";
 const channels = [
   { label: "X", handle: "@MoodzMaxime", url: "https://x.com/MoodzMaxime" },
   { label: "GitHub", handle: "Wieedze", url: "https://github.com/Wieedze" },
+  { label: "dev.to", handle: "wieedze", url: "https://dev.to/wieedze" },
   {
     label: "LinkedIn",
     handle: "maxime-saint-joannis",

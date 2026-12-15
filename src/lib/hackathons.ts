@@ -41,7 +41,7 @@ export const hackathons: Hackathon[] = [
     },
     media: [],
     learned:
-      "Presenting at Lisbon forced the story down to something a judge can verify in a minute: one signature, one on-chain cap, revocable anytime. The automated version we built there, an agent running DeFi inside the caveats you sign, came out of that pressure, and it convinced me the delegation framework is a product surface, not just plumbing.",
+      "Presenting at Lisbon forced the story down to something a judge can verify in a minute: one signature, one on-chain cap, revocable anytime. The automated version we built there, an agent running DeFi inside the caveats you sign, came out of that pressure, and it convinced me the delegation framework is a product surface, not just plumbing. Three months later I removed that agent version: most of it never worked end to end, and Hourglass is better as bounded payments.",
   },
   {
     slug: "gnosis-circles-thekitty",

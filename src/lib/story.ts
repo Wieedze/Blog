@@ -35,12 +35,12 @@ export const story: Chapter[] = [
     title: "Shipping on Intuition",
     body: "Sofia started with a schoolmate and a $20k Intuition grant, and grew into a full ecosystem around personal data and trust circles enforced on-chain. From there came hackathons at ETHGlobal Cannes and Lisbon, paid missions for intuition.box, and one thread I keep pulling: delegation and reputation.",
     detail:
-      "The grant turned a school project into responsibility: real users, an extension, an explorer, a mobile app, docs. The missions that followed (FeeProxy, Hourglass, Liquid Democracy) each went deeper into delegation.",
+      "The grant turned a school project into responsibility: real users, an extension, an explorer, a mobile app, docs. What followed (FeeProxy, Hourglass, Liquid Democracy, and now the DAO's delegated voting) kept going deeper into delegation.",
   },
   {
     theme: "Building in public",
     title: "In the open",
-    body: "I document the work as it happens, and every claim on this site points at something you can check: a repo, a live demo, or an address on-chain. Sofia is live and freshly repositioned, the Transubtil Records site just shipped, ARP is heading to its MVP, and my first VST plugin is taking shape.",
+    body: "I document the work as it happens, and every claim on this site points at something you can check: a repo, a live demo, or an address on-chain. Sofia and the Transubtil Records site are live, ARP is out on testnet, my first VST plugin is taking shape, and delegated voting for the intuition.box DAO is what I'm building right now.",
     detail:
       "This site is the log: journal notes written as things ship, hackathon debriefs that keep the misses in, and a now page that says what I'm actually doing this month.",
   },
